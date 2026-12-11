@@ -2,6 +2,16 @@
 
 A college assignment implementing retrieval-augmented generation (RAG) over a small university FAQ dataset. This is an independent educational project, not an official KL University service.
 
+## Online deployment (Streamlit Community Cloud)
+
+1. Sign in at https://share.streamlit.io/ with GitHub and authorize access to this repository.
+2. Create an app from `joseph00897/KLU-GPT`, branch `main`, entrypoint `app.py`. Select Python 3.12 in Advanced settings if available.
+3. Open the resulting app URL. Select Full RAG and enter your personal Groq API key in the password field.
+4. Expand **Assignment evaluation · 19 test questions**, select **Run 19 tests**, and download the actual CSV report. Capture screenshots of full RAG results.
+5. For public hosting, keep the server key unset so viewers supply their own. Never commit API keys. For private trusted deployments only, an optional server key can be enabled using environment variables `GROQ_API_KEY` and `KLU_ALLOW_SERVER_KEY=true`; this shares the server quota and is not recommended for public apps.
+
+Deployment and live test results are pending until an authorized hosting account and a valid API key are available. The first embedding-model download requires internet and sufficient RAM.
+
 ## Start here: Windows setup
 
 Use Python **3.11 or 3.12** (recommended for package compatibility), internet access, and a Groq API key. Open PowerShell inside the extracted `KLU-GPT` folder. If Python 3.12 is not installed, get it from https://www.python.org/downloads/ before proceeding.
@@ -14,7 +24,7 @@ Copy-Item .env.example .env
 ```
 
 1. Create an API key at https://console.groq.com/keys (account and applicable limits required).
-2. Open `.env` in Notepad and set `GROQ_API_KEY=your_actual_key`, or paste the key in the app sidebar. Never share or submit a real key.
+2. Open `.env` in Notepad and set `GROQ_API_KEY=your_actual_key`, and set `KLU_ALLOW_SERVER_KEY=true` for local/private use, or paste the key in the app sidebar. Never share or submit a real key.
 3. Start the application:
 
 ```powershell
