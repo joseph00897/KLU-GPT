@@ -1,3 +1,4 @@
+"""Generate actual test results; default is offline preview. Use --live for full RAG."""
 import argparse,csv,os
 from pathlib import Path
 from dotenv import load_dotenv
