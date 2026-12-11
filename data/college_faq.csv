@@ -1,0 +1,29 @@
+id,category,question,answer,source
+KLU-001,University,What does KLEF stand for?,KLEF stands for Koneru Lakshmaiah Education Foundation.,https://klef.net.in/
+KLU-002,University,When was KL College of Engineering established?,KL College of Engineering was established in 1980–81.,https://klef.net.in/
+KLU-003,University,Where is the flagship campus of KL University located?,"The flagship campus is in Vaddeswaram, Andhra Pradesh.",https://klef.net.in/admissions/index.html
+KLU-004,Admissions,Does KL University offer BCA?,BCA is listed among the university’s admissions programs.,https://klef.net.in/admissions/index.html
+KLU-005,Admissions,What is the admissions helpline phone number?,The published admissions helpline is +91 7815901716.,https://klef.net.in/admissions/index.html
+KLU-006,Admissions,What is the admissions email address?,The published admissions email is reach@kluniversity.in.,https://klef.net.in/admissions/index.html
+KLU-007,Admissions,How long is the integrated BBA LLB law program?,The integrated BBA LLB program is five years long.,https://klef.net.in/admissions/index.html
+KLU-008,Academics,What is the duration of the MCA program?,The MCA program is two years long.,https://klef.net.in/csa/index.html
+KLU-009,Academics,What specializations are available in MCA?,"MCA specializations include Data Science, AI and Cyber Security.",https://klef.net.in/csa/index.html
+KLU-010,Library,Can I access library electronic resources remotely off campus?,The library offers remote access to electronic resources.,https://library.kluniversity.in/
+KLU-011,Library,Does the library offer interlibrary loan services?,Interlibrary loan services are available on demand.,https://library.kluniversity.in/
+KLU-012,Library,Does the central library support departmental libraries?,The central library supports departmental libraries across the university’s schools.,https://library.kluniversity.in/
+KLU-013,Library,Where can I search the central library catalogue for books?,The online central library catalogue is available at https://library.kluniversity.in/.,https://library.kluniversity.in/
+KLU-014,Library,Where can I send library feedback or suggestions?,Library feedback can be emailed to rkkishore@kluniversity.in.,https://library.kluniversity.in/
+KLU-015,Student life,What is SAC at KL University?,"SAC is the Student Activity Centre, the university’s co-curricular development body.",https://sac.kluniversity.in/about
+KLU-016,Student life,How can I contact SAC for general enquiries?,General SAC enquiries can be sent to sac@kluniversity.in.,https://sac.kluniversity.in/contact
+KLU-017,Student life,Which club is for coding and hackathons?,"ZeroOne Code Club supports programming, coding challenges and hackathons.",https://sac.kluniversity.in/clubs/zeroone-code-club
+KLU-018,Student life,Which club teaches web development and full stack projects?,"WebApps Club focuses on frontend, backend and full-stack development.",https://sac.kluniversity.in/clubs/webapps-club
+KLU-019,Student life,Which club focuses on robotics and IoT automation?,"Automation Club explores robotics, IoT, sensors and automation.",https://sac.kluniversity.in/clubs/automation-club
+KLU-020,Student life,Which club is for competitive gaming and esports?,KL eSports Club focuses on competitive gaming and teamwork.,https://sac.kluniversity.in/clubs/kl-esports-club
+KLU-021,Student life,Which club is for music and singing?,Swara Music Club helps students develop musical talent.,https://sac.kluniversity.in/clubs/music-club
+KLU-022,Student life,What does the Cyber Security Club focus on?,"Cyber Security Club focuses on ethical hacking, CTFs and security awareness.",https://sac.kluniversity.in/clubs
+KLU-023,Student life,Which club focuses on electric vehicle technology?,Electric Vehicle Club focuses on EV technology and battery systems.,https://sac.kluniversity.in/clubs
+KLU-024,Student life,What points are awarded for SAC activities?,SAC activities earn SAMAM points toward the student development record.,https://sac.kluniversity.in/activities
+KLU-025,Student life,What is Surabhi 2K26?,Surabhi 2K26 is a university cultural festival celebrating creative arts.,https://sac.kluniversity.in/publications
+KLU-026,Student life,Which club is for social service and village outreach?,SVR Club focuses on community development and village outreach.,https://sac.kluniversity.in/clubs
+KLU-027,Student life,Which club focuses on tourism and heritage visits?,Yuva Tourism Club focuses on heritage and cultural tourism.,https://sac.kluniversity.in/clubs
+KLU-028,Student life,Which club focuses on vehicle design and motorsport racing?,Force Vega Racing focuses on vehicle design and motorsport engineering.,https://sac.kluniversity.in/clubs

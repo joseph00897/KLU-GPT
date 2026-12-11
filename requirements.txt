@@ -1,0 +1,8 @@
+streamlit>=1.41,<2
+pandas>=2.2,<3
+numpy>=1.26,<3
+sentence-transformers>=3.3,<6
+faiss-cpu>=1.9,<2
+groq>=0.15,<2
+python-dotenv>=1.0,<2
+scikit-learn>=1.5,<2
